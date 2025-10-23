@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jQuery mouseenter Example</title>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous"></script>
+
+  <script>
+    $(document).ready(function(){
+      // Mouse enters the box
+      $("#box").mouseenter(function(){
+        $(this).css("background-color", "lightgreen");
+        $(this).text("Mouse Entered!");
+      });
+
+      // Mouse leaves the box
+      $("#box").mouseleave(function(){
+        $(this).css("background-color", "lightcoral");
+        $(this).text("Hover Me");
+      });
+    });
+  </script>
+</head>
+<body>
+
+  <div id="box" style="
+    width:150px;
+    height:150px;
+    border:1px solid black;
+    background-color:lightcoral;
+    text-align:center;
+    line-height:150px;
+    font-weight:bold;">
+    Hover Me
+  </div>
+
+</body>
+</html>
